@@ -1,0 +1,53 @@
+{
+  "entete": {
+    "altLogo": "Inicio",
+    "placeholderRecherche": "Buscar",
+    "menuTeeshirts": "Camisetas",
+    "menuCasquettes": "Gorras",
+    "menuHoodies": "Sudaderas",
+    "menuAide": "Ayuda",
+    "menuNous": "Sobre nosotros"
+  },
+  "pied2page": {
+    "achatsTitre": "Tus compras",
+    "navAchatsFaq": "Preguntas frecuentes",
+    "navAchatsLivraison": "Entrega del paquete",
+    "navAchatsConditions": "Términos de venta",
+    "navAchatsConfidentialite": "Política de privacidad",
+    "aProposTitre": "Sobre teeTIM",
+    "aProposCompagnie": "La empresa",
+    "aProposEquipe": "El equipo",
+    "aProposEmplois": "Empleos",
+    "joindreTitre": "Contáctanos",
+    "joindreTelEtiquette": "Número gratuito: ",
+    "joindreCourrielEtiquette": "Correo: ",
+    "droits": "Todos los derechos reservados."
+  },
+  "accueil": {
+    "amorceTitre": "Camisetas, sudaderas y gorras hechas en Quebec 💯",
+    "amorceSousTitre": "Diseñadas en TIM con ❤️",
+    "amorceSousTitre2": "con un poquito de ayuda de DALL-E 😉",
+    "para1": "Hoy, la camiseta es una prenda esencial en el guardarropa de todos. Y en una era donde los problemas ambientales son más importantes que nunca, preferimos camisetas hechas en Quebec para reducir el impacto ambiental y resaltar la artesanía local.",
+    "para2": "Camiseta en V, cuello redondo, holgada o ajustada, mangas cortas o largas para los más frioleros, lisa o estampada para estilizar un conjunto... La camiseta está disponible en una variedad de colores, estilos y estampados."
+  },
+  "teeshirts": {
+    "titrePage": "Nuestras camisetas",
+    "aVenir": "Próximamente..."
+  },
+  "casquettes": {
+    "titrePage": "Nuestras gorras",
+    "aVenir": "Próximamente..."
+  },
+  "hoodies": {
+    "titrePage": "Nuestras sudaderas",
+    "textePrincipal": "Próximamente..."
+  },
+  "aide": {
+    "titrePage": "Siempre estamos escuchando",
+    "textePrincipal": "Próximamente..."
+  },
+  "apropos": {
+    "titrePage": "TeeTIM en resumen",
+    "textePrincipal": "Próximamente..."
+  }
+}

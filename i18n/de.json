@@ -1,0 +1,53 @@
+{
+  "entete": {
+    "altLogo": "Startseite",
+    "placeholderRecherche": "Suche",
+    "menuTeeshirts": "T-Shirts",
+    "menuCasquettes": "Caps",
+    "menuHoodies": "Hoodies",
+    "menuAide": "Hilfe",
+    "menuNous": "Über uns"
+  },
+  "pied2page": {
+    "achatsTitre": "Ihre Einkäufe",
+    "navAchatsFaq": "Häufig gestellte Fragen",
+    "navAchatsLivraison": "Paketlieferung",
+    "navAchatsConditions": "Verkaufsbedingungen",
+    "navAchatsConfidentialite": "Datenschutzrichtlinie",
+    "aProposTitre": "Über teeTIM",
+    "aProposCompagnie": "Das Unternehmen",
+    "aProposEquipe": "Das Team",
+    "aProposEmplois": "Jobs",
+    "joindreTitre": "Kontakt",
+    "joindreTelEtiquette": "Gebührenfrei: ",
+    "joindreCourrielEtiquette": "E-Mail: ",
+    "droits": "Alle Rechte vorbehalten."
+  },
+  "accueil": {
+    "amorceTitre": "T-Shirts, Hoodies und Caps aus Quebec 💯",
+    "amorceSousTitre": "Entworfen bei TIM mit ❤️",
+    "amorceSousTitre2": "mit ein bisschen Hilfe von DALL-E 😉",
+    "para1": "Heute ist das T-Shirt ein unverzichtbares Kleidungsstück in jeder Garderobe. Und in einer Zeit, in der Umweltfragen wichtiger denn je sind, bevorzugen wir T-Shirts aus Quebec, um die Umweltbelastung zu reduzieren und lokales Handwerk hervorzuheben.",
+    "para2": "V-Ausschnitt, Rundhals, locker oder eng, kurze oder lange Ärmel für die Kälteempfindlichen, einfarbig oder gemustert für ein stylisches Outfit... Das T-Shirt ist in verschiedenen Farben, Stilen und Mustern erhältlich."
+  },
+  "teeshirts": {
+    "titrePage": "Unsere T-Shirts",
+    "aVenir": "Demnächst..."
+  },
+  "casquettes": {
+    "titrePage": "Unsere Caps",
+    "aVenir": "Demnächst..."
+  },
+  "hoodies": {
+    "titrePage": "Unsere Hoodies",
+    "textePrincipal": "Demnächst..."
+  },
+  "aide": {
+    "titrePage": "Wir hören immer zu",
+    "textePrincipal": "Demnächst..."
+  },
+  "apropos": {
+    "titrePage": "TeeTIM im Überblick",
+    "textePrincipal": "Demnächst..."
+  }
+}
